@@ -1,0 +1,20 @@
+{
+    "name": "thechiddx3/telcodetect",
+    "description": "Instantly identify which Nigerian mobile network a phone number belongs to, by NCC-assigned prefix.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "classmap": [
+            "src/"
+        ]
+    },
+    "authors": [
+        {
+            "name": "TheChiddx3",
+            "email": "chiddx3@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1"
+    }
+}
